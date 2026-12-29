@@ -1,6 +1,6 @@
 # Midframe
 
-**Start editing before the shoot ends.**
+**The faster way from camera to edit.**
 
 Midframe sends original photos and videos from your phone to a computer over local Wi-Fi as you shoot — so you can open them in your editor right away instead of waiting for uploads or sharing links after the event.
 
